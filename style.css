@@ -92,6 +92,43 @@ body {
     align-items: center;
 }
 
+/* Information Section */
+.info {
+    padding: 50px 15% 100px;
+    text-align: center;
+}
+
+.info h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    margin-bottom: 48px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 170px;
+}
+
+.card-box {
+    width: 170px;
+    height: 170px;
+    border: 4px solid #3882F6;
+    border-radius: 16px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 16px;
+    color: #4B5563;
+}
+
 /* Quote Section */
 .quote {
     background-color: #E5E7EB;
